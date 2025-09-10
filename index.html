@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Custom Event</title>
+</head>
+<body>
+<button id="myBtn">Click Me</button>
+<p id="message"></p>
+<script>
+// 1. Create a custom event named "hello"
+let helloEvent = new Event("hello");
+// 2. When the event happens, show a message
+document.addEventListener("hello", function() {
+document.getElementById("message").textContent = "Hello Guys!";
+});
+// 3. When button is clicked, send (dispatch) the event
+document.getElementById("myBtn").addEventListener("click", function() { document.dispatchEvent (helloEvent);
+});
+</script>
+</body>
+</html>
